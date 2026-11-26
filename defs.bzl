@@ -96,6 +96,7 @@ def rust_bootstrap_library(
     if proc_macro:
         rust_proc_macro_alias(
             name = name,
+            actual = ":_{}".format(name),
             actual_plugin = ":_{}".format(name),
             default_target_platform = default_target_platform,
             target_compatible_with = target_compatible_with,
