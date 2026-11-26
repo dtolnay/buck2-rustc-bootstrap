@@ -1030,25 +1030,6 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "cc-1.2.16.crate",
-    sha256 = "be714c154be609ec7f5dad223a33bf1482fff90472de28f7362806e6d4832b8c",
-    size_bytes = 103847,
-    strip_prefix = "cc-1.2.16",
-    urls = ["https://static.crates.io/crates/cc/1.2.16/download"],
-    visibility = [],
-)
-
-rust_bootstrap_library(
-    name = "cc-1",
-    srcs = [":cc-1.2.16.crate"],
-    crate = "cc",
-    crate_root = "cc-1.2.16.crate/src/lib.rs",
-    edition = "2018",
-    visibility = [],
-    deps = [":shlex-1"],
-)
-
-crate_download(
     name = "cfg-if-1.0.5.crate",
     sha256 = "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600",
     size_bytes = 9578,
