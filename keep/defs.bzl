@@ -22,7 +22,7 @@ def name_of_keep(stage: str, *, default: str) -> str:
 
     if len(glob([keep + "/**"])) != 0:
         banner = "=" * 64
-        warning("\n{}\nWARNING: using {} toolchain from ./keep/{}\n{}".format(banner, stage, keep, banner))
+        print("\n{}\nWARNING: using {} toolchain from ./keep/{}\n{}".format(banner, stage, keep, banner))
 
     return keep
 
