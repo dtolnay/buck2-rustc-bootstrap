@@ -10,6 +10,8 @@ _buckconfig_remote_execution_properties = {
     if read_config("remote_execution_properties", prop)
 }
 
+_re_client_engine_address = read_config("buck2_re_client", "engine_address")
+
 def executor_config(configuration: ConfigurationInfo) -> CommandExecutorConfig:
     use_windows_path_separators = False
     remote_arch = "amd64"
@@ -19,7 +21,7 @@ def executor_config(configuration: ConfigurationInfo) -> CommandExecutorConfig:
         if str(value.label) == "prelude//cpu/constraints:cpu[arm64]":
             remote_arch = "arm64"
 
-    if read_config("buck2_re_client", "engine_address"):
+    if _re_client_engine_address:
         return CommandExecutorConfig(
             local_enabled = True,
             remote_enabled = True,
