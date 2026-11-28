@@ -113,6 +113,10 @@ def rust_bootstrap_library(
         preferred_linkage = preferred_linkage or "static",
         proc_macro = proc_macro,
         srcs = srcs + extra_srcs,
+        metadata_disambiguator = select({
+            "//constraints:compiler": "compiler",
+            "//constraints:library": "library",
+        }),
         target_compatible_with = target_compatible_with,
         visibility = visibility,
         **apply_platform_attrs(platform, kwargs | dict(
