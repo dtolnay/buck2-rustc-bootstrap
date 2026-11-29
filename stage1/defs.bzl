@@ -1,7 +1,7 @@
 load("@prelude//linking:link_info.bzl", "LinkStrategy")
 load("@prelude//rust:build_params.bzl", "MetadataKind")
 load("@prelude//rust:dep_context.bzl", "DepCollectionContext")
-load("@prelude//rust:link_info.bzl", "crate_deps")
+load("@prelude//rust:link_info.bzl", "RustProcMacroPlugin", "crate_deps")
 load(
     "@prelude//rust:rust_toolchain.bzl",
     "PanicRuntime",
@@ -110,6 +110,7 @@ sysroot = rule(
         "flagged_deps": attrs.default_only(attrs.set(attrs.tuple(attrs.dep(), attrs.list(attrs.string())), default = [])),
         "rust_toolchain": attrs.default_only(attrs.toolchain_dep(providers = [RustToolchainInfo], default = "toolchains//:rust")),
     },
+    uses_plugins = [RustProcMacroPlugin],
     supports_incoming_transition = True,
 )
 
