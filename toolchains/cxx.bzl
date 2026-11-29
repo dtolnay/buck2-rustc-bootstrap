@@ -79,6 +79,7 @@ def _cxx_toolchain_impl(ctx: AnalysisContext):
                 shared_library_versioned_name_format = shared_library_versioned_name_format,
             ),
             binary_utilities_info = BinaryUtilitiesInfo(
+                nm = RunInfo("nm"),
                 strip = RunInfo("strip"),
             ),
             cxx_compiler_info = CxxCompilerInfo(
