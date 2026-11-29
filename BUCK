@@ -271,38 +271,38 @@ rust_bootstrap_alias(
 )
 
 crate_download(
-    name = "allocator-api2-0.2.21.crate",
-    sha256 = "683d7910e743518b0e34f1186f92494becacb047c7b6bf616c96772180fef923",
-    size_bytes = 63622,
-    strip_prefix = "allocator-api2-0.2.21",
-    urls = ["https://static.crates.io/crates/allocator-api2/0.2.21/download"],
+    name = "allocator-api2-0.2.22.crate",
+    sha256 = "57b212daf2e827b1ccdd778b7eb48ba433e58cb0e4f27b43cd6b7a608425a014",
+    size_bytes = 64324,
+    strip_prefix = "allocator-api2-0.2.22",
+    urls = ["https://static.crates.io/crates/allocator-api2/0.2.22/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "allocator-api2-0.2",
-    srcs = [":allocator-api2-0.2.21.crate"],
+    srcs = [":allocator-api2-0.2.22.crate"],
     crate = "allocator_api2",
-    crate_root = "allocator-api2-0.2.21.crate/src/lib.rs",
+    crate_root = "allocator-api2-0.2.22.crate/src/lib.rs",
     edition = "2018",
     features = ["alloc"],
     visibility = [],
 )
 
 crate_download(
-    name = "annotate-snippets-0.12.16.crate",
-    sha256 = "f211a51805bc641f3ad5b7664c77d2547af685cc33b4cd8d31964027a46f13f1",
-    size_bytes = 56108,
-    strip_prefix = "annotate-snippets-0.12.16",
-    urls = ["https://static.crates.io/crates/annotate-snippets/0.12.16/download"],
+    name = "annotate-snippets-0.12.18.crate",
+    sha256 = "0258346f92c78dbc5b336b9a5b27c64447aa10643bc64e651db2edb145361564",
+    size_bytes = 61210,
+    strip_prefix = "annotate-snippets-0.12.18",
+    urls = ["https://static.crates.io/crates/annotate-snippets/0.12.18/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "annotate-snippets-0.12",
-    srcs = [":annotate-snippets-0.12.16.crate"],
+    srcs = [":annotate-snippets-0.12.18.crate"],
     crate = "annotate_snippets",
-    crate_root = "annotate-snippets-0.12.16.crate/src/lib.rs",
+    crate_root = "annotate-snippets-0.12.18.crate/src/lib.rs",
     edition = "2024",
     features = [
         "default",
@@ -451,38 +451,38 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "ar_archive_writer-0.5.3.crate",
-    sha256 = "73cd58deff2140a0a8eae87e417bd01db68a33e148aa93d1e8cd837e55e312b6",
-    size_bytes = 85482,
-    strip_prefix = "ar_archive_writer-0.5.3",
-    urls = ["https://static.crates.io/crates/ar_archive_writer/0.5.3/download"],
+    name = "ar_archive_writer-0.5.5.crate",
+    sha256 = "523e5e187fff36fcb8d1d19ccf0ca4ca43ec3d158316057f66dc6f72716bc5ec",
+    size_bytes = 40573,
+    strip_prefix = "ar_archive_writer-0.5.5",
+    urls = ["https://static.crates.io/crates/ar_archive_writer/0.5.5/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "ar_archive_writer-0.5",
-    srcs = [":ar_archive_writer-0.5.3.crate"],
+    srcs = [":ar_archive_writer-0.5.5.crate"],
     crate = "ar_archive_writer",
-    crate_root = "ar_archive_writer-0.5.3.crate/src/lib.rs",
+    crate_root = "ar_archive_writer-0.5.5.crate/src/lib.rs",
     edition = "2024",
     visibility = [],
     deps = [":object-0.39"],
 )
 
 crate_download(
-    name = "arrayvec-0.7.8.crate",
-    sha256 = "d3fb67a6e08acf24fdeccbac2cb6ac4305825bd1f117462e0e6f2f193345ad56",
-    size_bytes = 33260,
-    strip_prefix = "arrayvec-0.7.8",
-    urls = ["https://static.crates.io/crates/arrayvec/0.7.8/download"],
+    name = "arrayvec-0.7.9.crate",
+    sha256 = "47a64a0fd06e123e9e3cf3ad01432af17dcab8185e8023edcf184fe696f9675d",
+    size_bytes = 35336,
+    strip_prefix = "arrayvec-0.7.9",
+    urls = ["https://static.crates.io/crates/arrayvec/0.7.9/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "arrayvec-0.7",
-    srcs = [":arrayvec-0.7.8.crate"],
+    srcs = [":arrayvec-0.7.9.crate"],
     crate = "arrayvec",
-    crate_root = "arrayvec-0.7.8.crate/src/lib.rs",
+    crate_root = "arrayvec-0.7.9.crate/src/lib.rs",
     edition = "2018",
     visibility = [],
 )
@@ -685,10 +685,10 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "blake3-1.8.7.crate",
-    sha256 = "6d9e454fc11f76977dc803893aff6304ed33d6a26efae8696573bea74baa27ae",
-    size_bytes = 209726,
-    strip_prefix = "blake3-1.8.7",
+    name = "blake3-1.8.8.crate",
+    sha256 = "64c0e36294adc8db531500e3f2b8ec75c4af9177271e9c6d33f93609d56e57cd",
+    size_bytes = 211807,
+    strip_prefix = "blake3-1.8.8",
     sub_targets = [
         "c/blake3.c",
         "c/blake3.h",
@@ -709,15 +709,15 @@ crate_download(
         "c/blake3_sse41_x86-64_windows_gnu.S",
         "c/blake3_sse41_x86-64_windows_msvc.asm",
     ],
-    urls = ["https://static.crates.io/crates/blake3/1.8.7/download"],
+    urls = ["https://static.crates.io/crates/blake3/1.8.8/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "blake3-1",
-    srcs = [":blake3-1.8.7.crate"],
+    srcs = [":blake3-1.8.8.crate"],
     crate = "blake3",
-    crate_root = "blake3-1.8.7.crate/src/lib.rs",
+    crate_root = "blake3-1.8.8.crate/src/lib.rs",
     edition = "2024",
     features = [
         "default",
@@ -785,16 +785,16 @@ rust_bootstrap_library(
     deps = [
         ":arrayvec-0.7",
         ":cfg-if-1",
-        ":constant_time_eq-0.4",
+        ":constant_time_eq-0.6",
     ],
 )
 
 cxx_bootstrap_library(
     name = "blake3-1-simd_neon-aarch64",
-    srcs = [":blake3-1.8.7.crate[c/blake3_neon.c]"],
+    srcs = [":blake3-1.8.8.crate[c/blake3_neon.c]"],
     headers = [
-        ":blake3-1.8.7.crate[c/blake3.h]",
-        ":blake3-1.8.7.crate[c/blake3_impl.h]",
+        ":blake3-1.8.8.crate[c/blake3.h]",
+        ":blake3-1.8.8.crate[c/blake3_impl.h]",
     ],
     target_compatible_with = ["prelude//cpu/constraints:cpu[arm64]"],
     visibility = [],
@@ -803,17 +803,17 @@ cxx_bootstrap_library(
 cxx_bootstrap_library(
     name = "blake3-1-simd_x86_unix",
     srcs = [
-        ":blake3-1.8.7.crate[c/blake3.c]",
-        ":blake3-1.8.7.crate[c/blake3_avx2_x86-64_unix.S]",
-        ":blake3-1.8.7.crate[c/blake3_avx512_x86-64_unix.S]",
-        ":blake3-1.8.7.crate[c/blake3_dispatch.c]",
-        ":blake3-1.8.7.crate[c/blake3_portable.c]",
-        ":blake3-1.8.7.crate[c/blake3_sse2_x86-64_unix.S]",
-        ":blake3-1.8.7.crate[c/blake3_sse41_x86-64_unix.S]",
+        ":blake3-1.8.8.crate[c/blake3.c]",
+        ":blake3-1.8.8.crate[c/blake3_avx2_x86-64_unix.S]",
+        ":blake3-1.8.8.crate[c/blake3_avx512_x86-64_unix.S]",
+        ":blake3-1.8.8.crate[c/blake3_dispatch.c]",
+        ":blake3-1.8.8.crate[c/blake3_portable.c]",
+        ":blake3-1.8.8.crate[c/blake3_sse2_x86-64_unix.S]",
+        ":blake3-1.8.8.crate[c/blake3_sse41_x86-64_unix.S]",
     ],
     headers = [
-        ":blake3-1.8.7.crate[c/blake3.h]",
-        ":blake3-1.8.7.crate[c/blake3_impl.h]",
+        ":blake3-1.8.8.crate[c/blake3.h]",
+        ":blake3-1.8.8.crate[c/blake3_impl.h]",
     ],
     compiler_flags = [
         "-mavx512f",
@@ -829,17 +829,17 @@ cxx_bootstrap_library(
 cxx_bootstrap_library(
     name = "blake3-1-simd_x86_windows_gnu",
     srcs = [
-        ":blake3-1.8.7.crate[c/blake3.c]",
-        ":blake3-1.8.7.crate[c/blake3_avx2_x86-64_windows_gnu.S]",
-        ":blake3-1.8.7.crate[c/blake3_avx512_x86-64_windows_gnu.S]",
-        ":blake3-1.8.7.crate[c/blake3_dispatch.c]",
-        ":blake3-1.8.7.crate[c/blake3_portable.c]",
-        ":blake3-1.8.7.crate[c/blake3_sse2_x86-64_windows_gnu.S]",
-        ":blake3-1.8.7.crate[c/blake3_sse41_x86-64_windows_gnu.S]",
+        ":blake3-1.8.8.crate[c/blake3.c]",
+        ":blake3-1.8.8.crate[c/blake3_avx2_x86-64_windows_gnu.S]",
+        ":blake3-1.8.8.crate[c/blake3_avx512_x86-64_windows_gnu.S]",
+        ":blake3-1.8.8.crate[c/blake3_dispatch.c]",
+        ":blake3-1.8.8.crate[c/blake3_portable.c]",
+        ":blake3-1.8.8.crate[c/blake3_sse2_x86-64_windows_gnu.S]",
+        ":blake3-1.8.8.crate[c/blake3_sse41_x86-64_windows_gnu.S]",
     ],
     headers = [
-        ":blake3-1.8.7.crate[c/blake3.h]",
-        ":blake3-1.8.7.crate[c/blake3_impl.h]",
+        ":blake3-1.8.8.crate[c/blake3.h]",
+        ":blake3-1.8.8.crate[c/blake3_impl.h]",
     ],
     compiler_flags = [
         "-mavx512f",
@@ -855,17 +855,17 @@ cxx_bootstrap_library(
 cxx_bootstrap_library(
     name = "blake3-1-simd_x86_windows_msvc",
     srcs = [
-        ":blake3-1.8.7.crate[c/blake3.c]",
-        ":blake3-1.8.7.crate[c/blake3_avx2_x86-64_windows_msvc.asm]",
-        ":blake3-1.8.7.crate[c/blake3_avx512_x86-64_windows_msvc.asm]",
-        ":blake3-1.8.7.crate[c/blake3_dispatch.c]",
-        ":blake3-1.8.7.crate[c/blake3_portable.c]",
-        ":blake3-1.8.7.crate[c/blake3_sse2_x86-64_windows_msvc.asm]",
-        ":blake3-1.8.7.crate[c/blake3_sse41_x86-64_windows_msvc.asm]",
+        ":blake3-1.8.8.crate[c/blake3.c]",
+        ":blake3-1.8.8.crate[c/blake3_avx2_x86-64_windows_msvc.asm]",
+        ":blake3-1.8.8.crate[c/blake3_avx512_x86-64_windows_msvc.asm]",
+        ":blake3-1.8.8.crate[c/blake3_dispatch.c]",
+        ":blake3-1.8.8.crate[c/blake3_portable.c]",
+        ":blake3-1.8.8.crate[c/blake3_sse2_x86-64_windows_msvc.asm]",
+        ":blake3-1.8.8.crate[c/blake3_sse41_x86-64_windows_msvc.asm]",
     ],
     headers = [
-        ":blake3-1.8.7.crate[c/blake3.h]",
-        ":blake3-1.8.7.crate[c/blake3_impl.h]",
+        ":blake3-1.8.8.crate[c/blake3.h]",
+        ":blake3-1.8.8.crate[c/blake3_impl.h]",
     ],
     target_compatible_with = [
         "prelude//cpu/constraints:cpu[x86_64]",
@@ -914,19 +914,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "bstr-1.13.1.crate",
-    sha256 = "6bb31b46c14244e20ee9984b11bf5c992b91fb6939fea616e3512c8baecdbe5f",
-    size_bytes = 356631,
-    strip_prefix = "bstr-1.13.1",
-    urls = ["https://static.crates.io/crates/bstr/1.13.1/download"],
+    name = "bstr-1.14.0.crate",
+    sha256 = "a680398c10c7bc0488067c4612226ea905a85f607134b69f3068d505d58c4214",
+    size_bytes = 365442,
+    strip_prefix = "bstr-1.14.0",
+    urls = ["https://static.crates.io/crates/bstr/1.14.0/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "bstr-1",
-    srcs = [":bstr-1.13.1.crate"],
+    srcs = [":bstr-1.14.0.crate"],
     crate = "bstr",
-    crate_root = "bstr-1.13.1.crate/src/lib.rs",
+    crate_root = "bstr-1.14.0.crate/src/lib.rs",
     edition = "2021",
     features = [
         "alloc",
@@ -2492,22 +2492,45 @@ rust_bootstrap_buildscript_run(
 )
 
 crate_download(
-    name = "constant_time_eq-0.4.2.crate",
-    sha256 = "3d52eff69cd5e647efe296129160853a42795992097e8af39800e1060caeea9b",
-    size_bytes = 25831,
-    strip_prefix = "constant_time_eq-0.4.2",
-    urls = ["https://static.crates.io/crates/constant_time_eq/0.4.2/download"],
+    name = "constant_time_eq-0.6.2.crate",
+    sha256 = "144e7f1de087984240b7816d47f698b414979faa6f40839c5b86d6bd47db57b7",
+    size_bytes = 26315,
+    strip_prefix = "constant_time_eq-0.6.2",
+    urls = ["https://static.crates.io/crates/constant_time_eq/0.6.2/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
-    name = "constant_time_eq-0.4",
-    srcs = [":constant_time_eq-0.4.2.crate"],
+    name = "constant_time_eq-0.6",
+    srcs = [":constant_time_eq-0.6.2.crate"],
     crate = "constant_time_eq",
-    crate_root = "constant_time_eq-0.4.2.crate/src/lib.rs",
-    edition = "2024",
+    crate_root = "constant_time_eq-0.6.2.crate/src/lib.rs",
+    edition = "2021",
+    env = {
+        "OUT_DIR": "$(location :constant_time_eq-0.6-build-script-run[out_dir])",
+    },
+    features = ["std"],
+    rustc_flags = ["@$(location :constant_time_eq-0.6-build-script-run[rustc_flags])"],
+    visibility = [],
+)
+
+rust_bootstrap_binary(
+    name = "constant_time_eq-0.6-build-script-build",
+    srcs = [":constant_time_eq-0.6.2.crate"],
+    crate = "build_script_build",
+    crate_root = "constant_time_eq-0.6.2.crate/build.rs",
+    edition = "2021",
     features = ["std"],
     visibility = [],
+    deps = [":rustversion-1"],
+)
+
+rust_bootstrap_buildscript_run(
+    name = "constant_time_eq-0.6-build-script-run",
+    package_name = "constant_time_eq",
+    buildscript_rule = ":constant_time_eq-0.6-build-script-build",
+    features = ["std"],
+    version = "0.6.2",
 )
 
 rust_bootstrap_alias(
@@ -3117,19 +3140,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "crc32fast-1.5.2.crate",
-    sha256 = "01a7799fd6b852db0e61728dde9a204c423b44d689dbd432522543614b490e78",
-    size_bytes = 48100,
-    strip_prefix = "crc32fast-1.5.2",
-    urls = ["https://static.crates.io/crates/crc32fast/1.5.2/download"],
+    name = "crc32fast-1.5.6.crate",
+    sha256 = "fd9ae8fcb3ea71b0b26338b4ffb13006bb175de8fd07921089a906ce7e5e6945",
+    size_bytes = 57837,
+    strip_prefix = "crc32fast-1.5.6",
+    urls = ["https://static.crates.io/crates/crc32fast/1.5.6/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "crc32fast-1",
-    srcs = [":crc32fast-1.5.2.crate"],
+    srcs = [":crc32fast-1.5.6.crate"],
     crate = "crc32fast",
-    crate_root = "crc32fast-1.5.2.crate/src/lib.rs",
+    crate_root = "crc32fast-1.5.6.crate/src/lib.rs",
     edition = "2021",
     env = {
         "OUT_DIR": "$(location :crc32fast-1-build-script-run[out_dir])",
@@ -3142,9 +3165,9 @@ rust_bootstrap_library(
 
 rust_bootstrap_binary(
     name = "crc32fast-1-build-script-build",
-    srcs = [":crc32fast-1.5.2.crate"],
+    srcs = [":crc32fast-1.5.6.crate"],
     crate = "build_script_build",
-    crate_root = "crc32fast-1.5.2.crate/build.rs",
+    crate_root = "crc32fast-1.5.6.crate/build.rs",
     edition = "2021",
     features = ["std"],
     visibility = [],
@@ -3155,7 +3178,7 @@ rust_bootstrap_buildscript_run(
     package_name = "crc32fast",
     buildscript_rule = ":crc32fast-1-build-script-build",
     features = ["std"],
-    version = "1.5.2",
+    version = "1.5.6",
 )
 
 crate_download(
@@ -3309,40 +3332,40 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "ctrlc-3.5.2.crate",
-    sha256 = "e0b1fab2ae45819af2d0731d60f2afe17227ebb1a1538a236da84c93e9a60162",
-    size_bytes = 14194,
-    strip_prefix = "ctrlc-3.5.2",
-    urls = ["https://static.crates.io/crates/ctrlc/3.5.2/download"],
+    name = "ctrlc-3.5.3.crate",
+    sha256 = "11247e6c4f83c2b15748f4873805483deaa2bbc855e773817c07a9f987f55c62",
+    size_bytes = 14404,
+    strip_prefix = "ctrlc-3.5.3",
+    urls = ["https://static.crates.io/crates/ctrlc/3.5.3/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "ctrlc-3",
-    srcs = [":ctrlc-3.5.2.crate"],
+    srcs = [":ctrlc-3.5.3.crate"],
     crate = "ctrlc",
-    crate_root = "ctrlc-3.5.2.crate/src/lib.rs",
+    crate_root = "ctrlc-3.5.3.crate/src/lib.rs",
     edition = "2021",
     platform = {
         "linux-arm64-compiler": dict(
-            deps = [":nix-0.31"],
+            deps = [":nix-0.32"],
         ),
         "linux-riscv64-compiler": dict(
-            deps = [":nix-0.31"],
+            deps = [":nix-0.32"],
         ),
         "linux-x86_64-compiler": dict(
-            deps = [":nix-0.31"],
+            deps = [":nix-0.32"],
         ),
         "macos-arm64-compiler": dict(
             deps = [
                 ":dispatch2-0.3",
-                ":nix-0.31",
+                ":nix-0.32",
             ],
         ),
         "macos-x86_64-compiler": dict(
             deps = [
                 ":dispatch2-0.3",
-                ":nix-0.31",
+                ":nix-0.32",
             ],
         ),
         "windows-gnu-compiler": dict(
@@ -3619,19 +3642,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "either-1.18.0.crate",
-    sha256 = "252afb9ae5eaa683babdc6a068b3f5726eb19e05070c731f9b2a23a7c3e8ed34",
-    size_bytes = 22357,
-    strip_prefix = "either-1.18.0",
-    urls = ["https://static.crates.io/crates/either/1.18.0/download"],
+    name = "either-1.19.0.crate",
+    sha256 = "0e9c71c2167ca323c882b99918929403426e2373ea17242ff5653e0d5e1058be",
+    size_bytes = 22501,
+    strip_prefix = "either-1.19.0",
+    urls = ["https://static.crates.io/crates/either/1.19.0/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "either-1",
-    srcs = [":either-1.18.0.crate"],
+    srcs = [":either-1.19.0.crate"],
     crate = "either",
-    crate_root = "either-1.18.0.crate/src/lib.rs",
+    crate_root = "either-1.19.0.crate/src/lib.rs",
     edition = "2021",
     features = [
         "default",
@@ -3681,37 +3704,37 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "equivalent-1.0.2.crate",
-    sha256 = "877a4ace8713b0bcf2a4e7eec82529c029f1d0619886d18145fea96c3ffe5c0f",
-    size_bytes = 7419,
-    strip_prefix = "equivalent-1.0.2",
-    urls = ["https://static.crates.io/crates/equivalent/1.0.2/download"],
+    name = "equivalent-1.0.3.crate",
+    sha256 = "00d174d5400e5e8fd687ad1049e2f578285fa914201b1af7e8b112a4546bd826",
+    size_bytes = 7495,
+    strip_prefix = "equivalent-1.0.3",
+    urls = ["https://static.crates.io/crates/equivalent/1.0.3/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "equivalent-1",
-    srcs = [":equivalent-1.0.2.crate"],
+    srcs = [":equivalent-1.0.3.crate"],
     crate = "equivalent",
-    crate_root = "equivalent-1.0.2.crate/src/lib.rs",
+    crate_root = "equivalent-1.0.3.crate/src/lib.rs",
     edition = "2015",
     visibility = [],
 )
 
 crate_download(
-    name = "errno-0.3.14.crate",
-    sha256 = "39cab71617ae0d63f51a36d69f866391735b51691dbda63cf6f96d042b63efeb",
-    size_bytes = 12002,
-    strip_prefix = "errno-0.3.14",
-    urls = ["https://static.crates.io/crates/errno/0.3.14/download"],
+    name = "errno-0.3.15.crate",
+    sha256 = "e35d6e78f4cebb90e51d543db8fe41528851d6deeef6ef21ebd4bfdc1e784776",
+    size_bytes = 12800,
+    strip_prefix = "errno-0.3.15",
+    urls = ["https://static.crates.io/crates/errno/0.3.15/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "errno-0.3",
-    srcs = [":errno-0.3.14.crate"],
+    srcs = [":errno-0.3.15.crate"],
     crate = "errno",
-    crate_root = "errno-0.3.14.crate/src/lib.rs",
+    crate_root = "errno-0.3.15.crate/src/lib.rs",
     edition = "2018",
     features = ["std"],
     visibility = [],
@@ -3742,37 +3765,37 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "find-msvc-tools-0.1.14.crate",
-    sha256 = "aedcfb3409746eddb02b9e19ebda1c3394f759a152e48ee875a0844d1b955484",
-    size_bytes = 31390,
-    strip_prefix = "find-msvc-tools-0.1.14",
-    urls = ["https://static.crates.io/crates/find-msvc-tools/0.1.14/download"],
+    name = "find-msvc-tools-0.1.16.crate",
+    sha256 = "3e44f110d1777dc6559a51e7d45083945ded4f1bf3305494350f693b6d20b9c8",
+    size_bytes = 32810,
+    strip_prefix = "find-msvc-tools-0.1.16",
+    urls = ["https://static.crates.io/crates/find-msvc-tools/0.1.16/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "find-msvc-tools-0.1",
-    srcs = [":find-msvc-tools-0.1.14.crate"],
+    srcs = [":find-msvc-tools-0.1.16.crate"],
     crate = "find_msvc_tools",
-    crate_root = "find-msvc-tools-0.1.14.crate/src/lib.rs",
+    crate_root = "find-msvc-tools-0.1.16.crate/src/lib.rs",
     edition = "2021",
     visibility = [],
 )
 
 crate_download(
-    name = "flate2-1.1.10.crate",
-    sha256 = "6e634e2e0ebac1ee034020da1ca582e17ffe4e0f5e985823721e168928136dcb",
-    size_bytes = 80244,
-    strip_prefix = "flate2-1.1.10",
-    urls = ["https://static.crates.io/crates/flate2/1.1.10/download"],
+    name = "flate2-1.1.11.crate",
+    sha256 = "626d4928326b646e70f65ed36fc7cf9f206bdb68a0019ee7c6b4709da4e084c4",
+    size_bytes = 89270,
+    strip_prefix = "flate2-1.1.11",
+    urls = ["https://static.crates.io/crates/flate2/1.1.11/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "flate2-1",
-    srcs = [":flate2-1.1.10.crate"],
+    srcs = [":flate2-1.1.11.crate"],
     crate = "flate2",
-    crate_root = "flate2-1.1.10.crate/src/lib.rs",
+    crate_root = "flate2-1.1.11.crate/src/lib.rs",
     edition = "2018",
     features = [
         "any_impl",
@@ -3902,19 +3925,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "form_urlencoded-1.2.2.crate",
-    sha256 = "cb4cb245038516f5f85277875cdaa4f7d2c9a0fa0468de06ed190163b1581fcf",
-    size_bytes = 9347,
-    strip_prefix = "form_urlencoded-1.2.2",
-    urls = ["https://static.crates.io/crates/form_urlencoded/1.2.2/download"],
+    name = "form_urlencoded-1.2.3.crate",
+    sha256 = "afa489199eaffb1211795df1c6236ce1ad0d41a6fa45250add73e3b02420f06e",
+    size_bytes = 9323,
+    strip_prefix = "form_urlencoded-1.2.3",
+    urls = ["https://static.crates.io/crates/form_urlencoded/1.2.3/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "form_urlencoded-1",
-    srcs = [":form_urlencoded-1.2.2.crate"],
+    srcs = [":form_urlencoded-1.2.3.crate"],
     crate = "form_urlencoded",
-    crate_root = "form_urlencoded-1.2.2.crate/src/lib.rs",
+    crate_root = "form_urlencoded-1.2.3.crate/src/lib.rs",
     edition = "2018",
     features = [
         "alloc",
@@ -4411,19 +4434,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "icu_collections-2.3.0.crate",
-    sha256 = "fa68d21081c4a05d5a901a1c62add574c77048b6a1c67be3b50ce0b60d4ca513",
-    size_bytes = 87970,
-    strip_prefix = "icu_collections-2.3.0",
-    urls = ["https://static.crates.io/crates/icu_collections/2.3.0/download"],
+    name = "icu_collections-2.4.0.crate",
+    sha256 = "fe090a42a0d3140fed8c63263ed1fecc02422cb2f4bfe55cd8de2de1b8e105dd",
+    size_bytes = 102334,
+    strip_prefix = "icu_collections-2.4.0",
+    urls = ["https://static.crates.io/crates/icu_collections/2.4.0/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "icu_collections-2",
-    srcs = [":icu_collections-2.3.0.crate"],
+    srcs = [":icu_collections-2.4.0.crate"],
     crate = "icu_collections",
-    crate_root = "icu_collections-2.3.0.crate/src/lib.rs",
+    crate_root = "icu_collections-2.4.0.crate/src/lib.rs",
     edition = "2024",
     visibility = [],
     deps = [
@@ -4437,19 +4460,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "icu_list-2.3.0.crate",
-    sha256 = "5a5c625125085fac4bf9ad111888a90c6ab9dc7bcaec392ca79cab417f46e3fb",
-    size_bytes = 22940,
-    strip_prefix = "icu_list-2.3.0",
-    urls = ["https://static.crates.io/crates/icu_list/2.3.0/download"],
+    name = "icu_list-2.4.0.crate",
+    sha256 = "61b7401916042e00e2ff603d4a1dd4767772ec361d341a03e549ed2879b56591",
+    size_bytes = 22935,
+    strip_prefix = "icu_list-2.4.0",
+    urls = ["https://static.crates.io/crates/icu_list/2.4.0/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "icu_list-2",
-    srcs = [":icu_list-2.3.0.crate"],
+    srcs = [":icu_list-2.4.0.crate"],
     crate = "icu_list",
-    crate_root = "icu_list-2.3.0.crate/src/lib.rs",
+    crate_root = "icu_list-2.4.0.crate/src/lib.rs",
     edition = "2024",
     features = ["alloc"],
     visibility = [],
@@ -4462,19 +4485,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "icu_locale-2.3.1.crate",
-    sha256 = "785f595c61ef57169a467eeed7b4b6936a66f6cacbb116a96ee86da983251bf4",
-    size_bytes = 45700,
-    strip_prefix = "icu_locale-2.3.1",
-    urls = ["https://static.crates.io/crates/icu_locale/2.3.1/download"],
+    name = "icu_locale-2.4.0.crate",
+    sha256 = "fe8fa57bcddc15cb921582ee5259c5b77da39f946f188ca5213fad24d9241236",
+    size_bytes = 45710,
+    strip_prefix = "icu_locale-2.4.0",
+    urls = ["https://static.crates.io/crates/icu_locale/2.4.0/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "icu_locale-2",
-    srcs = [":icu_locale-2.3.1.crate"],
+    srcs = [":icu_locale-2.4.0.crate"],
     crate = "icu_locale",
-    crate_root = "icu_locale-2.3.1.crate/src/lib.rs",
+    crate_root = "icu_locale-2.4.0.crate/src/lib.rs",
     edition = "2024",
     features = ["compiled_data"],
     visibility = [],
@@ -4490,19 +4513,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "icu_locale_core-2.3.0.crate",
-    sha256 = "d56e28588da92eee5c3201a6eff33fabdd49b62269c8938d4ff050ce4d900deb",
-    size_bytes = 80250,
-    strip_prefix = "icu_locale_core-2.3.0",
-    urls = ["https://static.crates.io/crates/icu_locale_core/2.3.0/download"],
+    name = "icu_locale_core-2.4.0.crate",
+    sha256 = "25d29b57c17c6528d0dc4c2141cfa2d08200465acb537a3909c8b9b8a4a984c0",
+    size_bytes = 80269,
+    strip_prefix = "icu_locale_core-2.4.0",
+    urls = ["https://static.crates.io/crates/icu_locale_core/2.4.0/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "icu_locale_core-2",
-    srcs = [":icu_locale_core-2.3.0.crate"],
+    srcs = [":icu_locale_core-2.4.0.crate"],
     crate = "icu_locale_core",
-    crate_root = "icu_locale_core-2.3.0.crate/src/lib.rs",
+    crate_root = "icu_locale_core-2.4.0.crate/src/lib.rs",
     edition = "2024",
     features = [
         "alloc",
@@ -4519,37 +4542,37 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "icu_locale_data-2.3.0.crate",
-    sha256 = "d37d91460e362a5cf58907cd7ce871411775ee6294e49a5cc8e6cec16dfa75ea",
-    size_bytes = 1820649,
-    strip_prefix = "icu_locale_data-2.3.0",
-    urls = ["https://static.crates.io/crates/icu_locale_data/2.3.0/download"],
+    name = "icu_locale_data-2.4.0.crate",
+    sha256 = "a64014dac577a11d8d2cee48517c73c1984bd72ab11031e934269bd3cefb2ad9",
+    size_bytes = 1871814,
+    strip_prefix = "icu_locale_data-2.4.0",
+    urls = ["https://static.crates.io/crates/icu_locale_data/2.4.0/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "icu_locale_data-2",
-    srcs = [":icu_locale_data-2.3.0.crate"],
+    srcs = [":icu_locale_data-2.4.0.crate"],
     crate = "icu_locale_data",
-    crate_root = "icu_locale_data-2.3.0.crate/src/lib.rs",
+    crate_root = "icu_locale_data-2.4.0.crate/src/lib.rs",
     edition = "2024",
     visibility = [],
 )
 
 crate_download(
-    name = "icu_locale_fallback-2.3.0.crate",
-    sha256 = "251af8e57c9400e3eb58242fe5b8b1152b2a64fdf4cf632f923c38ccee6f2fa9",
-    size_bytes = 16436,
-    strip_prefix = "icu_locale_fallback-2.3.0",
-    urls = ["https://static.crates.io/crates/icu_locale_fallback/2.3.0/download"],
+    name = "icu_locale_fallback-2.4.0.crate",
+    sha256 = "406e9ae5b95d8aa37db6293405931b766a6172d1848daee22d70eb44aa78a43c",
+    size_bytes = 16979,
+    strip_prefix = "icu_locale_fallback-2.4.0",
+    urls = ["https://static.crates.io/crates/icu_locale_fallback/2.4.0/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "icu_locale_fallback-2",
-    srcs = [":icu_locale_fallback-2.3.0.crate"],
+    srcs = [":icu_locale_fallback-2.4.0.crate"],
     crate = "icu_locale_fallback",
-    crate_root = "icu_locale_fallback-2.3.0.crate/src/lib.rs",
+    crate_root = "icu_locale_fallback-2.4.0.crate/src/lib.rs",
     edition = "2024",
     features = ["compiled_data"],
     visibility = [],
@@ -4564,37 +4587,37 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "icu_locale_fallback_data-2.3.0.crate",
-    sha256 = "decf2a22ec8fa68f1a0c1129a3f8583f8f8bc24e8b9ccbe98ead99f62a4dc3a8",
-    size_bytes = 6784,
-    strip_prefix = "icu_locale_fallback_data-2.3.0",
-    urls = ["https://static.crates.io/crates/icu_locale_fallback_data/2.3.0/download"],
+    name = "icu_locale_fallback_data-2.4.0.crate",
+    sha256 = "3632ebbd0c5c3637ba1a40bdf8288f2cb9d2268e73441a69d5fc73d7cfbaa87c",
+    size_bytes = 6856,
+    strip_prefix = "icu_locale_fallback_data-2.4.0",
+    urls = ["https://static.crates.io/crates/icu_locale_fallback_data/2.4.0/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "icu_locale_fallback_data-2",
-    srcs = [":icu_locale_fallback_data-2.3.0.crate"],
+    srcs = [":icu_locale_fallback_data-2.4.0.crate"],
     crate = "icu_locale_fallback_data",
-    crate_root = "icu_locale_fallback_data-2.3.0.crate/src/lib.rs",
+    crate_root = "icu_locale_fallback_data-2.4.0.crate/src/lib.rs",
     edition = "2024",
     visibility = [],
 )
 
 crate_download(
-    name = "icu_normalizer-2.3.0.crate",
-    sha256 = "12f9cf5f235641ed274641dd81c3f28d870e276763d0797aeeab72317b1c646f",
-    size_bytes = 530595,
-    strip_prefix = "icu_normalizer-2.3.0",
-    urls = ["https://static.crates.io/crates/icu_normalizer/2.3.0/download"],
+    name = "icu_normalizer-2.4.0.crate",
+    sha256 = "404a3b8c486f205c87fe7f23ab6894d84a4ad76d6e4671ae1981ba7def87c599",
+    size_bytes = 536741,
+    strip_prefix = "icu_normalizer-2.4.0",
+    urls = ["https://static.crates.io/crates/icu_normalizer/2.4.0/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "icu_normalizer-2",
-    srcs = [":icu_normalizer-2.3.0.crate"],
+    srcs = [":icu_normalizer-2.4.0.crate"],
     crate = "icu_normalizer",
-    crate_root = "icu_normalizer-2.3.0.crate/src/lib.rs",
+    crate_root = "icu_normalizer-2.4.0.crate/src/lib.rs",
     edition = "2024",
     features = ["compiled_data"],
     visibility = [],
@@ -4608,37 +4631,37 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "icu_normalizer_data-2.3.0.crate",
-    sha256 = "1563da1ed3e0b3bf3d74c9b85917ac9c56464d2f57242270c09c9e752f8021a0",
-    size_bytes = 67215,
-    strip_prefix = "icu_normalizer_data-2.3.0",
-    urls = ["https://static.crates.io/crates/icu_normalizer_data/2.3.0/download"],
+    name = "icu_normalizer_data-2.4.0.crate",
+    sha256 = "20f0088bfb7441f7a37fa0c9e20cb1e9cba1cac6b9ce8cd2a6dc44294f8e8cbc",
+    size_bytes = 68011,
+    strip_prefix = "icu_normalizer_data-2.4.0",
+    urls = ["https://static.crates.io/crates/icu_normalizer_data/2.4.0/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "icu_normalizer_data-2",
-    srcs = [":icu_normalizer_data-2.3.0.crate"],
+    srcs = [":icu_normalizer_data-2.4.0.crate"],
     crate = "icu_normalizer_data",
-    crate_root = "icu_normalizer_data-2.3.0.crate/src/lib.rs",
+    crate_root = "icu_normalizer_data-2.4.0.crate/src/lib.rs",
     edition = "2024",
     visibility = [],
 )
 
 crate_download(
-    name = "icu_properties-2.3.0.crate",
-    sha256 = "7e7ca276ad3145661a65914e6daf131ca5120cd3dcee8f8f3214b8875184a148",
-    size_bytes = 102637,
-    strip_prefix = "icu_properties-2.3.0",
-    urls = ["https://static.crates.io/crates/icu_properties/2.3.0/download"],
+    name = "icu_properties-2.4.0.crate",
+    sha256 = "2ea83d991c56158f7cf898bf86436c1dfe7c07ee82fe88951f2695c9f37a379f",
+    size_bytes = 146217,
+    strip_prefix = "icu_properties-2.4.0",
+    urls = ["https://static.crates.io/crates/icu_properties/2.4.0/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "icu_properties-2",
-    srcs = [":icu_properties-2.3.0.crate"],
+    srcs = [":icu_properties-2.4.0.crate"],
     crate = "icu_properties",
-    crate_root = "icu_properties-2.3.0.crate/src/lib.rs",
+    crate_root = "icu_properties-2.4.0.crate/src/lib.rs",
     edition = "2024",
     features = ["compiled_data"],
     visibility = [],
@@ -4654,37 +4677,37 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "icu_properties_data-2.3.0.crate",
-    sha256 = "e590f038c1464a96894fd6d10127e90a8be4509f56ff7ecef851b15cee0b7caa",
-    size_bytes = 169152,
-    strip_prefix = "icu_properties_data-2.3.0",
-    urls = ["https://static.crates.io/crates/icu_properties_data/2.3.0/download"],
+    name = "icu_properties_data-2.4.0.crate",
+    sha256 = "b98f29af82d02b163fe50161388350e743bb3107cc8e8c2f7314cb505faddfcf",
+    size_bytes = 186846,
+    strip_prefix = "icu_properties_data-2.4.0",
+    urls = ["https://static.crates.io/crates/icu_properties_data/2.4.0/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "icu_properties_data-2",
-    srcs = [":icu_properties_data-2.3.0.crate"],
+    srcs = [":icu_properties_data-2.4.0.crate"],
     crate = "icu_properties_data",
-    crate_root = "icu_properties_data-2.3.0.crate/src/lib.rs",
+    crate_root = "icu_properties_data-2.4.0.crate/src/lib.rs",
     edition = "2024",
     visibility = [],
 )
 
 crate_download(
-    name = "icu_provider-2.3.1.crate",
-    sha256 = "d27bbb9d3abbefac45d55f647c9de1d44aafcd1186eb91879afef17c396c3e73",
-    size_bytes = 52447,
-    strip_prefix = "icu_provider-2.3.1",
-    urls = ["https://static.crates.io/crates/icu_provider/2.3.1/download"],
+    name = "icu_provider-2.4.0.crate",
+    sha256 = "413099315636c588ee8f011190b329b971a09a8fae9d157e01dcae8379468514",
+    size_bytes = 52461,
+    strip_prefix = "icu_provider-2.4.0",
+    urls = ["https://static.crates.io/crates/icu_provider/2.4.0/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "icu_provider-2",
-    srcs = [":icu_provider-2.3.1.crate"],
+    srcs = [":icu_provider-2.4.0.crate"],
     crate = "icu_provider",
-    crate_root = "icu_provider-2.3.1.crate/src/lib.rs",
+    crate_root = "icu_provider-2.4.0.crate/src/lib.rs",
     edition = "2024",
     features = [
         "alloc",
@@ -4886,37 +4909,37 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "itoa-1.0.18.crate",
-    sha256 = "8f42a60cbdf9a97f5d2305f08a87dc4e09308d1276d28c869c684d7777685682",
-    size_bytes = 15935,
-    strip_prefix = "itoa-1.0.18",
-    urls = ["https://static.crates.io/crates/itoa/1.0.18/download"],
+    name = "itoa-1.0.19.crate",
+    sha256 = "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4",
+    size_bytes = 16014,
+    strip_prefix = "itoa-1.0.19",
+    urls = ["https://static.crates.io/crates/itoa/1.0.19/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "itoa-1",
-    srcs = [":itoa-1.0.18.crate"],
+    srcs = [":itoa-1.0.19.crate"],
     crate = "itoa",
-    crate_root = "itoa-1.0.18.crate/src/lib.rs",
+    crate_root = "itoa-1.0.19.crate/src/lib.rs",
     edition = "2021",
     visibility = [],
 )
 
 crate_download(
-    name = "jiff-0.2.37.crate",
-    sha256 = "0ab1baf72f08796de0260609515130699b890ac25f30e610ad894bc5856cafdb",
-    size_bytes = 674376,
-    strip_prefix = "jiff-0.2.37",
-    urls = ["https://static.crates.io/crates/jiff/0.2.37/download"],
+    name = "jiff-0.2.46.crate",
+    sha256 = "175dc66334db3b9ab9985bf8b61cfed50dc16d20964bb47f9e479adcae984a7f",
+    size_bytes = 702038,
+    strip_prefix = "jiff-0.2.46",
+    urls = ["https://static.crates.io/crates/jiff/0.2.46/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "jiff-0.2",
-    srcs = [":jiff-0.2.37.crate"],
+    srcs = [":jiff-0.2.46.crate"],
     crate = "jiff",
-    crate_root = "jiff-0.2.37.crate/src/lib.rs",
+    crate_root = "jiff-0.2.46.crate/src/lib.rs",
     edition = "2021",
     features = [
         "alloc",
@@ -4929,19 +4952,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "jiff-core-0.1.1.crate",
-    sha256 = "5e52fe76043ccecc9005d2305ebaadf7d7fc0cc89ca6baa10a94d6bc68c7128c",
-    size_bytes = 129192,
-    strip_prefix = "jiff-core-0.1.1",
-    urls = ["https://static.crates.io/crates/jiff-core/0.1.1/download"],
+    name = "jiff-core-0.1.8.crate",
+    sha256 = "e599b80292e597019b8b3e392de3f4bea2959ddfb8c7dff60e035e9e311a2c1b",
+    size_bytes = 131487,
+    strip_prefix = "jiff-core-0.1.8",
+    urls = ["https://static.crates.io/crates/jiff-core/0.1.8/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "jiff-core-0.1",
-    srcs = [":jiff-core-0.1.1.crate"],
+    srcs = [":jiff-core-0.1.8.crate"],
     crate = "jiff_core",
-    crate_root = "jiff-core-0.1.1.crate/src/lib.rs",
+    crate_root = "jiff-core-0.1.8.crate/src/lib.rs",
     edition = "2021",
     features = [
         "alloc",
@@ -5028,19 +5051,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "libc-0.2.189.crate",
-    sha256 = "3eaf3ede3fee6db1a4c2ee091bf8a8b4dccdc6d17f656fb07896ee72867612f2",
-    size_bytes = 851502,
-    strip_prefix = "libc-0.2.189",
-    urls = ["https://static.crates.io/crates/libc/0.2.189/download"],
+    name = "libc-0.2.191.crate",
+    sha256 = "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a",
+    size_bytes = 855401,
+    strip_prefix = "libc-0.2.191",
+    urls = ["https://static.crates.io/crates/libc/0.2.191/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "libc-0.2",
-    srcs = [":libc-0.2.189.crate"],
+    srcs = [":libc-0.2.191.crate"],
     crate = "libc",
-    crate_root = "libc-0.2.189.crate/src/lib.rs",
+    crate_root = "libc-0.2.191.crate/src/lib.rs",
     edition = "2021",
     env = {
         "OUT_DIR": "$(location :libc-0.2-build-script-run[out_dir])",
@@ -5148,9 +5171,9 @@ rust_bootstrap_library(
 
 rust_bootstrap_binary(
     name = "libc-0.2-build-script-build",
-    srcs = [":libc-0.2.189.crate"],
+    srcs = [":libc-0.2.191.crate"],
     crate = "build_script_build",
-    crate_root = "libc-0.2.189.crate/build.rs",
+    crate_root = "libc-0.2.191.crate/build.rs",
     edition = "2021",
     platform = {
         "linux-arm64-compiler": dict(
@@ -5341,7 +5364,7 @@ rust_bootstrap_buildscript_run(
             ],
         ),
     },
-    version = "0.2.189",
+    version = "0.2.191",
 )
 
 crate_download(
@@ -5386,19 +5409,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "libloading-0.9.0.crate",
-    sha256 = "754ca22de805bb5744484a5b151a9e1a8e837d5dc232c2d7d8c2e3492edc8b60",
-    size_bytes = 33816,
-    strip_prefix = "libloading-0.9.0",
-    urls = ["https://static.crates.io/crates/libloading/0.9.0/download"],
+    name = "libloading-0.9.1.crate",
+    sha256 = "a1832accd5a4ca2795ace4d05d15c4039be15b62d3b950eff99746a990e3cc10",
+    size_bytes = 31795,
+    strip_prefix = "libloading-0.9.1",
+    urls = ["https://static.crates.io/crates/libloading/0.9.1/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "libloading-0.9",
-    srcs = [":libloading-0.9.0.crate"],
+    srcs = [":libloading-0.9.1.crate"],
     crate = "libloading",
-    crate_root = "libloading-0.9.0.crate/src/lib.rs",
+    crate_root = "libloading-0.9.1.crate/src/lib.rs",
     edition = "2021",
     features = [
         "default",
@@ -5499,19 +5522,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "log-0.4.34.crate",
-    sha256 = "f9f8bd3e56ce4dfc153cf470fffbfa98c7620958b312ca5c3a4b8d5181fd13c6",
-    size_bytes = 53395,
-    strip_prefix = "log-0.4.34",
-    urls = ["https://static.crates.io/crates/log/0.4.34/download"],
+    name = "log-0.4.35.crate",
+    sha256 = "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c",
+    size_bytes = 54093,
+    strip_prefix = "log-0.4.35",
+    urls = ["https://static.crates.io/crates/log/0.4.35/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "log-0.4",
-    srcs = [":log-0.4.34.crate"],
+    srcs = [":log-0.4.35.crate"],
     crate = "log",
-    crate_root = "log-0.4.34.crate/src/lib.rs",
+    crate_root = "log-0.4.35.crate/src/lib.rs",
     edition = "2021",
     features = [
         "alloc",
@@ -5943,28 +5966,28 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "nix-0.31.3.crate",
-    sha256 = "cf20d2fde8ff38632c426f1165ed7436270b44f199fc55284c38276f9db47c3d",
-    size_bytes = 347476,
-    strip_prefix = "nix-0.31.3",
-    urls = ["https://static.crates.io/crates/nix/0.31.3/download"],
+    name = "nix-0.32.0.crate",
+    sha256 = "77730ed34f01f4990cb2ea67fec715ecebc6fab9a6396cf83c5529b13f581bdc",
+    size_bytes = 349366,
+    strip_prefix = "nix-0.32.0",
+    urls = ["https://static.crates.io/crates/nix/0.32.0/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
-    name = "nix-0.31",
-    srcs = [":nix-0.31.3.crate"],
+    name = "nix-0.32",
+    srcs = [":nix-0.32.0.crate"],
     crate = "nix",
-    crate_root = "nix-0.31.3.crate/src/lib.rs",
+    crate_root = "nix-0.32.0.crate/src/lib.rs",
     edition = "2021",
     env = {
-        "OUT_DIR": "$(location :nix-0.31-build-script-run[out_dir])",
+        "OUT_DIR": "$(location :nix-0.32-build-script-run[out_dir])",
     },
     features = [
         "process",
         "signal",
     ],
-    rustc_flags = ["@$(location :nix-0.31-build-script-run[rustc_flags])"],
+    rustc_flags = ["@$(location :nix-0.32-build-script-run[rustc_flags])"],
     visibility = [],
     deps = [
         ":bitflags-2",
@@ -5974,10 +5997,10 @@ rust_bootstrap_library(
 )
 
 rust_bootstrap_binary(
-    name = "nix-0.31-build-script-build",
-    srcs = [":nix-0.31.3.crate"],
+    name = "nix-0.32-build-script-build",
+    srcs = [":nix-0.32.0.crate"],
     crate = "build_script_build",
-    crate_root = "nix-0.31.3.crate/build.rs",
+    crate_root = "nix-0.32.0.crate/build.rs",
     edition = "2021",
     features = [
         "process",
@@ -5988,14 +6011,14 @@ rust_bootstrap_binary(
 )
 
 rust_bootstrap_buildscript_run(
-    name = "nix-0.31-build-script-run",
+    name = "nix-0.32-build-script-run",
     package_name = "nix",
-    buildscript_rule = ":nix-0.31-build-script-build",
+    buildscript_rule = ":nix-0.32-build-script-build",
     features = [
         "process",
         "signal",
     ],
-    version = "0.31.3",
+    version = "0.32.0",
 )
 
 crate_download(
@@ -6095,22 +6118,22 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "objc2-0.6.4.crate",
-    sha256 = "3a12a8ed07aefc768292f076dc3ac8c48f3781c8f2d5851dd3d98950e8c5a89f",
-    size_bytes = 275200,
-    strip_prefix = "objc2-0.6.4",
-    urls = ["https://static.crates.io/crates/objc2/0.6.4/download"],
+    name = "objc2-0.6.5.crate",
+    sha256 = "08849bbd4767dfae9457696856ae1c84fe4e0281bbe4a7abff2d0e06fb7981f8",
+    size_bytes = 276781,
+    strip_prefix = "objc2-0.6.5",
+    urls = ["https://static.crates.io/crates/objc2/0.6.5/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "objc2-0.6",
-    srcs = [":objc2-0.6.4.crate"],
+    srcs = [":objc2-0.6.5.crate"],
     crate = "objc2",
-    crate_root = "objc2-0.6.4.crate/src/lib.rs",
+    crate_root = "objc2-0.6.5.crate/src/lib.rs",
     edition = "2021",
     env = {
-        "CARGO_PKG_VERSION": "0.6.4",
+        "CARGO_PKG_VERSION": "0.6.5",
         "OUT_DIR": "$(location :objc2-0.6-build-script-run[out_dir])",
     },
     features = [
@@ -6124,12 +6147,12 @@ rust_bootstrap_library(
 
 rust_bootstrap_binary(
     name = "objc2-0.6-build-script-build",
-    srcs = [":objc2-0.6.4.crate"],
+    srcs = [":objc2-0.6.5.crate"],
     crate = "build_script_build",
-    crate_root = "objc2-0.6.4.crate/build.rs",
+    crate_root = "objc2-0.6.5.crate/build.rs",
     edition = "2021",
     env = {
-        "CARGO_PKG_VERSION": "0.6.4",
+        "CARGO_PKG_VERSION": "0.6.5",
     },
     features = [
         "alloc",
@@ -6146,7 +6169,7 @@ rust_bootstrap_buildscript_run(
         "alloc",
         "std",
     ],
-    version = "0.6.4",
+    version = "0.6.5",
 )
 
 crate_download(
@@ -6935,19 +6958,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "pin-project-lite-0.2.17.crate",
-    sha256 = "a89322df9ebe1c1578d689c92318e070967d1042b512afbe49518723f4e6d5cd",
-    size_bytes = 31034,
-    strip_prefix = "pin-project-lite-0.2.17",
-    urls = ["https://static.crates.io/crates/pin-project-lite/0.2.17/download"],
+    name = "pin-project-lite-0.2.18.crate",
+    sha256 = "c938015719552d665fd0553b90d96cd7ff58e83e4c061ca99e6bb78865a72752",
+    size_bytes = 31543,
+    strip_prefix = "pin-project-lite-0.2.18",
+    urls = ["https://static.crates.io/crates/pin-project-lite/0.2.18/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "pin-project-lite-0.2",
-    srcs = [":pin-project-lite-0.2.17.crate"],
+    srcs = [":pin-project-lite-0.2.18.crate"],
     crate = "pin_project_lite",
-    crate_root = "pin-project-lite-0.2.17.crate/src/lib.rs",
+    crate_root = "pin-project-lite-0.2.18.crate/src/lib.rs",
     edition = "2018",
     visibility = [],
 )
@@ -7578,19 +7601,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "regex-1.13.1.crate",
-    sha256 = "f020237b6c8eed93db2e2cb53c00c60a8e1bc73da7d073199a1180401450218d",
-    size_bytes = 157118,
-    strip_prefix = "regex-1.13.1",
-    urls = ["https://static.crates.io/crates/regex/1.13.1/download"],
+    name = "regex-1.13.2.crate",
+    sha256 = "9807af0e638c12e753aa1b4e601791bf2a8f71274023c8bbeec12fc149950857",
+    size_bytes = 162594,
+    strip_prefix = "regex-1.13.2",
+    urls = ["https://static.crates.io/crates/regex/1.13.2/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "regex-1",
-    srcs = [":regex-1.13.1.crate"],
+    srcs = [":regex-1.13.2.crate"],
     crate = "regex",
-    crate_root = "regex-1.13.1.crate/src/lib.rs",
+    crate_root = "regex-1.13.2.crate/src/lib.rs",
     edition = "2021",
     features = [
         "default",
@@ -7621,19 +7644,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "regex-automata-0.4.18.crate",
-    sha256 = "ad8553b9b26413251cbf30e620595c7a41b3887f03da04579c0e6b0d6a06b4b2",
-    size_bytes = 628707,
-    strip_prefix = "regex-automata-0.4.18",
-    urls = ["https://static.crates.io/crates/regex-automata/0.4.18/download"],
+    name = "regex-automata-0.4.19.crate",
+    sha256 = "41d60ef07df457506a0a1a2073112eb4aae5733dbd2813c3da77d1b0fd441158",
+    size_bytes = 630798,
+    strip_prefix = "regex-automata-0.4.19",
+    urls = ["https://static.crates.io/crates/regex-automata/0.4.19/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "regex-automata-0.4",
-    srcs = [":regex-automata-0.4.18.crate"],
+    srcs = [":regex-automata-0.4.19.crate"],
     crate = "regex_automata",
-    crate_root = "regex-automata-0.4.18.crate/src/lib.rs",
+    crate_root = "regex-automata-0.4.19.crate/src/lib.rs",
     edition = "2021",
     features = [
         "alloc",
@@ -7670,19 +7693,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "regex-syntax-0.8.11.crate",
-    sha256 = "d6f6ff9a378485b298a5286656da665ba74413d36db0979633275d2e708145d4",
-    size_bytes = 359055,
-    strip_prefix = "regex-syntax-0.8.11",
-    urls = ["https://static.crates.io/crates/regex-syntax/0.8.11/download"],
+    name = "regex-syntax-0.8.12.crate",
+    sha256 = "d902046e6a28a1e4c3cab97258a0ce11e994903f01c2d97a9447a0b3df85f4f6",
+    size_bytes = 359630,
+    strip_prefix = "regex-syntax-0.8.12",
+    urls = ["https://static.crates.io/crates/regex-syntax/0.8.12/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "regex-syntax-0.8",
-    srcs = [":regex-syntax-0.8.11.crate"],
+    srcs = [":regex-syntax-0.8.12.crate"],
     crate = "regex_syntax",
-    crate_root = "regex-syntax-0.8.11.crate/src/lib.rs",
+    crate_root = "regex-syntax-0.8.12.crate/src/lib.rs",
     edition = "2021",
     features = [
         "default",
@@ -12853,19 +12876,19 @@ rust_bootstrap_binary(
 )
 
 crate_download(
-    name = "rustix-1.1.5.crate",
-    sha256 = "891efababe418670775f199f0d233d84843c227a0949a883ce15b37c78d6629d",
-    size_bytes = 425681,
-    strip_prefix = "rustix-1.1.5",
-    urls = ["https://static.crates.io/crates/rustix/1.1.5/download"],
+    name = "rustix-1.1.6.crate",
+    sha256 = "e5e76742e5294153d4dde1207dbec5bdd81eef6fabdc0d2118babadabfd858aa",
+    size_bytes = 426484,
+    strip_prefix = "rustix-1.1.6",
+    urls = ["https://static.crates.io/crates/rustix/1.1.6/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "rustix-1",
-    srcs = [":rustix-1.1.5.crate"],
+    srcs = [":rustix-1.1.6.crate"],
     crate = "rustix",
-    crate_root = "rustix-1.1.5.crate/src/lib.rs",
+    crate_root = "rustix-1.1.6.crate/src/lib.rs",
     edition = "2021",
     env = {
         "OUT_DIR": "$(location :rustix-1-build-script-run[out_dir])",
@@ -12906,9 +12929,9 @@ rust_bootstrap_library(
 
 rust_bootstrap_binary(
     name = "rustix-1-build-script-build",
-    srcs = [":rustix-1.1.5.crate"],
+    srcs = [":rustix-1.1.6.crate"],
     crate = "build_script_build",
-    crate_root = "rustix-1.1.5.crate/build.rs",
+    crate_root = "rustix-1.1.6.crate/build.rs",
     edition = "2021",
     features = [
         "alloc",
@@ -12929,7 +12952,46 @@ rust_bootstrap_buildscript_run(
         "fs",
         "std",
     ],
-    version = "1.1.5",
+    version = "1.1.6",
+)
+
+crate_download(
+    name = "rustversion-1.0.23.crate",
+    sha256 = "cf54715a573b99ac80df0bc206da022bcd442c974952c7b9720069370852e21f",
+    size_bytes = 21013,
+    strip_prefix = "rustversion-1.0.23",
+    urls = ["https://static.crates.io/crates/rustversion/1.0.23/download"],
+    visibility = [],
+)
+
+rust_bootstrap_library(
+    name = "rustversion-1",
+    srcs = [":rustversion-1.0.23.crate"],
+    crate = "rustversion",
+    crate_root = "rustversion-1.0.23.crate/src/lib.rs",
+    edition = "2018",
+    env = {
+        "OUT_DIR": "$(location :rustversion-1-build-script-run[out_dir])",
+    },
+    proc_macro = True,
+    rustc_flags = ["@$(location :rustversion-1-build-script-run[rustc_flags])"],
+    visibility = [],
+)
+
+rust_bootstrap_binary(
+    name = "rustversion-1-build-script-build",
+    srcs = [":rustversion-1.0.23.crate"],
+    crate = "build_script_build",
+    crate_root = "rustversion-1.0.23.crate/build/build.rs",
+    edition = "2018",
+    visibility = [],
+)
+
+rust_bootstrap_buildscript_run(
+    name = "rustversion-1-build-script-run",
+    package_name = "rustversion",
+    buildscript_rule = ":rustversion-1-build-script-build",
+    version = "1.0.23",
 )
 
 crate_download(
@@ -12957,19 +13019,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "schemars-1.2.2.crate",
-    sha256 = "687274d293b6cdc6e73e0fee520bf2049650090d7164f87672d212a3c530cf4a",
-    size_bytes = 94320,
-    strip_prefix = "schemars-1.2.2",
-    urls = ["https://static.crates.io/crates/schemars/1.2.2/download"],
+    name = "schemars-1.2.3.crate",
+    sha256 = "ab508826f74a77ca9d5aba6ff19b522583ee3eaf28a19384ff3d0e5835fadf6e",
+    size_bytes = 94602,
+    strip_prefix = "schemars-1.2.3",
+    urls = ["https://static.crates.io/crates/schemars/1.2.3/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "schemars-1",
-    srcs = [":schemars-1.2.2.crate"],
+    srcs = [":schemars-1.2.3.crate"],
     crate = "schemars",
-    crate_root = "schemars-1.2.2.crate/src/lib.rs",
+    crate_root = "schemars-1.2.3.crate/src/lib.rs",
     edition = "2021",
     features = [
         "default",
@@ -12988,19 +13050,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "schemars_derive-1.2.2.crate",
-    sha256 = "d98c67716b46af2f0b8cf752abc930f6f9aecfbf671ecfb531db8a31dbe4e2ba",
-    size_bytes = 31436,
-    strip_prefix = "schemars_derive-1.2.2",
-    urls = ["https://static.crates.io/crates/schemars_derive/1.2.2/download"],
+    name = "schemars_derive-1.2.3.crate",
+    sha256 = "e1c3a92094fa7d61aa124645844facb6b554dfc797136d0f5fd1f890e2bffc69",
+    size_bytes = 31435,
+    strip_prefix = "schemars_derive-1.2.3",
+    urls = ["https://static.crates.io/crates/schemars_derive/1.2.3/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "schemars_derive-1",
-    srcs = [":schemars_derive-1.2.2.crate"],
+    srcs = [":schemars_derive-1.2.3.crate"],
     crate = "schemars_derive",
-    crate_root = "schemars_derive-1.2.2.crate/src/lib.rs",
+    crate_root = "schemars_derive-1.2.3.crate/src/lib.rs",
     edition = "2021",
     proc_macro = True,
     visibility = [],
@@ -13277,19 +13339,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "serde_json-1.0.151.crate",
-    sha256 = "c841b55ecdae098c80dcae9cf767f6f8a0c2cdb3416bbef72181df4d0fe73f14",
-    size_bytes = 156556,
-    strip_prefix = "serde_json-1.0.151",
-    urls = ["https://static.crates.io/crates/serde_json/1.0.151/download"],
+    name = "serde_json-1.0.154.crate",
+    sha256 = "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6",
+    size_bytes = 158079,
+    strip_prefix = "serde_json-1.0.154",
+    urls = ["https://static.crates.io/crates/serde_json/1.0.154/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "serde_json-1",
-    srcs = [":serde_json-1.0.151.crate"],
+    srcs = [":serde_json-1.0.154.crate"],
     crate = "serde_json",
-    crate_root = "serde_json-1.0.151.crate/src/lib.rs",
+    crate_root = "serde_json-1.0.154.crate/src/lib.rs",
     edition = "2021",
     env = {
         "OUT_DIR": "$(location :serde_json-1-build-script-run[out_dir])",
@@ -13312,9 +13374,9 @@ rust_bootstrap_library(
 
 rust_bootstrap_binary(
     name = "serde_json-1-build-script-build",
-    srcs = [":serde_json-1.0.151.crate"],
+    srcs = [":serde_json-1.0.154.crate"],
     crate = "build_script_build",
-    crate_root = "serde_json-1.0.151.crate/build.rs",
+    crate_root = "serde_json-1.0.154.crate/build.rs",
     edition = "2021",
     features = [
         "alloc",
@@ -13335,7 +13397,7 @@ rust_bootstrap_buildscript_run(
         "std",
         "unbounded_depth",
     ],
-    version = "1.0.151",
+    version = "1.0.154",
 )
 
 crate_download(
@@ -13361,19 +13423,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "serde_spanned-1.1.1.crate",
-    sha256 = "6662b5879511e06e8999a8a235d848113e942c9124f211511b16466ee2995f26",
-    size_bytes = 11025,
-    strip_prefix = "serde_spanned-1.1.1",
-    urls = ["https://static.crates.io/crates/serde_spanned/1.1.1/download"],
+    name = "serde_spanned-1.1.3.crate",
+    sha256 = "9c187e0a369471c550af028cba56d4f4fa2a489ad28151ae95a4d340a2a8b782",
+    size_bytes = 11176,
+    strip_prefix = "serde_spanned-1.1.3",
+    urls = ["https://static.crates.io/crates/serde_spanned/1.1.3/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "serde_spanned-1",
-    srcs = [":serde_spanned-1.1.1.crate"],
+    srcs = [":serde_spanned-1.1.3.crate"],
     crate = "serde_spanned",
-    crate_root = "serde_spanned-1.1.1.crate/src/lib.rs",
+    crate_root = "serde_spanned-1.1.3.crate/src/lib.rs",
     edition = "2024",
     features = [
         "alloc",
@@ -13534,19 +13596,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "smallvec-1.16.2.crate",
-    sha256 = "f9395f0f0eee849a9b707b2f06bb92a6a422090e2123bb2ef8e87a0e61892a8e",
-    size_bytes = 34874,
-    strip_prefix = "smallvec-1.16.2",
-    urls = ["https://static.crates.io/crates/smallvec/1.16.2/download"],
+    name = "smallvec-1.16.6.crate",
+    sha256 = "3244542535d5de959d90ec55d1b5ff0fd2bb7b1310223907d5f11932847f7b59",
+    size_bytes = 34956,
+    strip_prefix = "smallvec-1.16.6",
+    urls = ["https://static.crates.io/crates/smallvec/1.16.6/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "smallvec-1",
-    srcs = [":smallvec-1.16.2.crate"],
+    srcs = [":smallvec-1.16.6.crate"],
     crate = "smallvec",
-    crate_root = "smallvec-1.16.2.crate/src/lib.rs",
+    crate_root = "smallvec-1.16.6.crate/src/lib.rs",
     edition = "2018",
     features = [
         "const_generics",
@@ -15421,19 +15483,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "syn-3.0.6.crate",
-    sha256 = "8593e8e72159ed2257d083c7a454a85cbf854f37a0966d8d483aff8c8a3ebcee",
-    size_bytes = 313821,
-    strip_prefix = "syn-3.0.6",
-    urls = ["https://static.crates.io/crates/syn/3.0.6/download"],
+    name = "syn-3.0.10.crate",
+    sha256 = "4ae9ccbea3a7b0b09443036490c8f34a8b1b760fd345e5c0dae0aac718faea79",
+    size_bytes = 314214,
+    strip_prefix = "syn-3.0.10",
+    urls = ["https://static.crates.io/crates/syn/3.0.10/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "syn-3",
-    srcs = [":syn-3.0.6.crate"],
+    srcs = [":syn-3.0.10.crate"],
     crate = "syn",
-    crate_root = "syn-3.0.6.crate/src/lib.rs",
+    crate_root = "syn-3.0.10.crate/src/lib.rs",
     edition = "2021",
     features = [
         "clone-impls",
@@ -15672,19 +15734,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "thin-vec-0.2.20.crate",
-    sha256 = "4568d7e143ec86d2021c338bae2afa88699e84b8e0af523626654fe6f03a1748",
-    size_bytes = 40793,
-    strip_prefix = "thin-vec-0.2.20",
-    urls = ["https://static.crates.io/crates/thin-vec/0.2.20/download"],
+    name = "thin-vec-0.2.21.crate",
+    sha256 = "d6a4b9ba8738cb4a4f399d37e266becfd475e75eb73425b87a05a2f2039ba63e",
+    size_bytes = 40544,
+    strip_prefix = "thin-vec-0.2.21",
+    urls = ["https://static.crates.io/crates/thin-vec/0.2.21/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "thin-vec-0.2",
-    srcs = [":thin-vec-0.2.20.crate"],
+    srcs = [":thin-vec-0.2.21.crate"],
     crate = "thin_vec",
-    crate_root = "thin-vec-0.2.20.crate/src/lib.rs",
+    crate_root = "thin-vec-0.2.21.crate/src/lib.rs",
     edition = "2024",
     features = [
         "default",
@@ -15842,19 +15904,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "tinystr-0.8.4.crate",
-    sha256 = "b1e27c91459209c2986af3dcf603a5a74a4368754ce37414f59acc971167f643",
-    size_bytes = 25003,
-    strip_prefix = "tinystr-0.8.4",
-    urls = ["https://static.crates.io/crates/tinystr/0.8.4/download"],
+    name = "tinystr-0.8.5.crate",
+    sha256 = "abc840c238154d58f9e86b2792261edfde565a17696e1cda1a449de27979801a",
+    size_bytes = 25049,
+    strip_prefix = "tinystr-0.8.5",
+    urls = ["https://static.crates.io/crates/tinystr/0.8.5/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "tinystr-0.8",
-    srcs = [":tinystr-0.8.4.crate"],
+    srcs = [":tinystr-0.8.5.crate"],
     crate = "tinystr",
-    crate_root = "tinystr-0.8.4.crate/src/lib.rs",
+    crate_root = "tinystr-0.8.5.crate/src/lib.rs",
     edition = "2021",
     features = [
         "alloc",
@@ -15891,19 +15953,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "toml-1.1.6+spec-1.1.0.crate",
-    sha256 = "920602543f0911ab71da12c50d59701da54c196d1a2bf5cb4b75667f137a406a",
-    size_bytes = 55947,
-    strip_prefix = "toml-1.1.6+spec-1.1.0",
-    urls = ["https://static.crates.io/crates/toml/1.1.6+spec-1.1.0/download"],
+    name = "toml-1.2.3+spec-1.1.0.crate",
+    sha256 = "26b1f26e9485c1fa43ee89fe76e9f3fb9e2e52bb227f8594b4d687496b83d073",
+    size_bytes = 57827,
+    strip_prefix = "toml-1.2.3+spec-1.1.0",
+    urls = ["https://static.crates.io/crates/toml/1.2.3+spec-1.1.0/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "toml-1",
-    srcs = [":toml-1.1.6+spec-1.1.0.crate"],
+    srcs = [":toml-1.2.3+spec-1.1.0.crate"],
     crate = "toml",
-    crate_root = "toml-1.1.6+spec-1.1.0.crate/src/lib.rs",
+    crate_root = "toml-1.2.3+spec-1.1.0.crate/src/lib.rs",
     edition = "2024",
     features = [
         "parse",
@@ -15921,19 +15983,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "toml_datetime-1.1.1+spec-1.1.0.crate",
-    sha256 = "3165f65f62e28e0115a00b2ebdd37eb6f3b641855f9d636d3cd4103767159ad7",
-    size_bytes = 17982,
-    strip_prefix = "toml_datetime-1.1.1+spec-1.1.0",
-    urls = ["https://static.crates.io/crates/toml_datetime/1.1.1+spec-1.1.0/download"],
+    name = "toml_datetime-1.1.3+spec-1.1.0.crate",
+    sha256 = "173f25c883cd2176a2d8212155638c0a60d484a9d84546d270866f40f56b6e49",
+    size_bytes = 18227,
+    strip_prefix = "toml_datetime-1.1.3+spec-1.1.0",
+    urls = ["https://static.crates.io/crates/toml_datetime/1.1.3+spec-1.1.0/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "toml_datetime-1",
-    srcs = [":toml_datetime-1.1.1+spec-1.1.0.crate"],
+    srcs = [":toml_datetime-1.1.3+spec-1.1.0.crate"],
     crate = "toml_datetime",
-    crate_root = "toml_datetime-1.1.1+spec-1.1.0.crate/src/lib.rs",
+    crate_root = "toml_datetime-1.1.3+spec-1.1.0.crate/src/lib.rs",
     edition = "2024",
     features = [
         "alloc",
@@ -15943,19 +16005,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "toml_parser-1.1.3+spec-1.1.0.crate",
-    sha256 = "1d38ac1cf9b95face32296c0a3ede1fdc270627c9d9c02a7274dd6d960dc4d56",
-    size_bytes = 35888,
-    strip_prefix = "toml_parser-1.1.3+spec-1.1.0",
-    urls = ["https://static.crates.io/crates/toml_parser/1.1.3+spec-1.1.0/download"],
+    name = "toml_parser-1.1.7+spec-1.1.0.crate",
+    sha256 = "0bb28d6e049a9766c3bd91a8326e6179f5b132dec87906bb97018ef7a2f3431a",
+    size_bytes = 36690,
+    strip_prefix = "toml_parser-1.1.7+spec-1.1.0",
+    urls = ["https://static.crates.io/crates/toml_parser/1.1.7+spec-1.1.0/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "toml_parser-1",
-    srcs = [":toml_parser-1.1.3+spec-1.1.0.crate"],
+    srcs = [":toml_parser-1.1.7+spec-1.1.0.crate"],
     crate = "toml_parser",
-    crate_root = "toml_parser-1.1.3+spec-1.1.0.crate/src/lib.rs",
+    crate_root = "toml_parser-1.1.7+spec-1.1.0.crate/src/lib.rs",
     edition = "2024",
     features = [
         "alloc",
@@ -16197,19 +16259,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "twox-hash-2.1.4.crate",
-    sha256 = "5283634e518fe9e82c7b20520bb4bc209009fd16c82077c802f8111ecbb0117a",
-    size_bytes = 37026,
-    strip_prefix = "twox-hash-2.1.4",
-    urls = ["https://static.crates.io/crates/twox-hash/2.1.4/download"],
+    name = "twox-hash-2.1.5.crate",
+    sha256 = "86a801b3cea342a06d468c8710662aa29e5e05e4f5c0d62f00bbb7f2ad7941c2",
+    size_bytes = 38461,
+    strip_prefix = "twox-hash-2.1.5",
+    urls = ["https://static.crates.io/crates/twox-hash/2.1.5/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "twox-hash-2",
-    srcs = [":twox-hash-2.1.4.crate"],
+    srcs = [":twox-hash-2.1.5.crate"],
     crate = "twox_hash",
-    crate_root = "twox-hash-2.1.4.crate/src/lib.rs",
+    crate_root = "twox-hash-2.1.5.crate/src/lib.rs",
     edition = "2021",
     features = ["xxhash64"],
     visibility = [],
@@ -16348,55 +16410,55 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "unicase-2.9.0.crate",
-    sha256 = "dbc4bc3a9f746d862c45cb89d705aa10f187bb96c76001afab07a0d35ce60142",
-    size_bytes = 24368,
-    strip_prefix = "unicase-2.9.0",
-    urls = ["https://static.crates.io/crates/unicase/2.9.0/download"],
+    name = "unicase-2.10.0.crate",
+    sha256 = "357cc3acc6a036009fd6c973ed009037c732d60d0b4f6c673e9041497482a28f",
+    size_bytes = 24312,
+    strip_prefix = "unicase-2.10.0",
+    urls = ["https://static.crates.io/crates/unicase/2.10.0/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "unicase-2",
-    srcs = [":unicase-2.9.0.crate"],
+    srcs = [":unicase-2.10.0.crate"],
     crate = "unicase",
-    crate_root = "unicase-2.9.0.crate/src/lib.rs",
+    crate_root = "unicase-2.10.0.crate/src/lib.rs",
     edition = "2018",
     visibility = [],
 )
 
 crate_download(
-    name = "unicode-ident-1.0.24.crate",
-    sha256 = "e6e4313cd5fcd3dad5cafa179702e2b244f760991f45397d14d4ebf38247da75",
-    size_bytes = 49298,
-    strip_prefix = "unicode-ident-1.0.24",
-    urls = ["https://static.crates.io/crates/unicode-ident/1.0.24/download"],
+    name = "unicode-ident-1.0.27.crate",
+    sha256 = "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563",
+    size_bytes = 48807,
+    strip_prefix = "unicode-ident-1.0.27",
+    urls = ["https://static.crates.io/crates/unicode-ident/1.0.27/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "unicode-ident-1",
-    srcs = [":unicode-ident-1.0.24.crate"],
+    srcs = [":unicode-ident-1.0.27.crate"],
     crate = "unicode_ident",
-    crate_root = "unicode-ident-1.0.24.crate/src/lib.rs",
+    crate_root = "unicode-ident-1.0.27.crate/src/lib.rs",
     edition = "2021",
     visibility = [],
 )
 
 crate_download(
-    name = "unicode-normalization-0.1.25.crate",
-    sha256 = "5fd4f6878c9cb28d874b009da9e8d183b5abc80117c40bbd187a1fde336be6e8",
-    size_bytes = 128462,
-    strip_prefix = "unicode-normalization-0.1.25",
-    urls = ["https://static.crates.io/crates/unicode-normalization/0.1.25/download"],
+    name = "unicode-normalization-0.1.26.crate",
+    sha256 = "75cd3fb03d5288b3ba9a1ee103ac7e9cbb59f0b03d64f8ddfcc04dd42758a85d",
+    size_bytes = 130122,
+    strip_prefix = "unicode-normalization-0.1.26",
+    urls = ["https://static.crates.io/crates/unicode-normalization/0.1.26/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "unicode-normalization-0.1",
-    srcs = [":unicode-normalization-0.1.25.crate"],
+    srcs = [":unicode-normalization-0.1.26.crate"],
     crate = "unicode_normalization",
-    crate_root = "unicode-normalization-0.1.25.crate/src/lib.rs",
+    crate_root = "unicode-normalization-0.1.26.crate/src/lib.rs",
     edition = "2018",
     features = [
         "default",
@@ -16407,56 +16469,56 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "unicode-properties-0.1.4.crate",
-    sha256 = "7df058c713841ad818f1dc5d3fd88063241cc61f49f5fbea4b951e8cf5a8d71d",
-    size_bytes = 42752,
-    strip_prefix = "unicode-properties-0.1.4",
-    urls = ["https://static.crates.io/crates/unicode-properties/0.1.4/download"],
+    name = "unicode-properties-0.1.5.crate",
+    sha256 = "993ad287eb20e8ba755312801cfe1413e0f25d604075863acaddca10b04c1833",
+    size_bytes = 40636,
+    strip_prefix = "unicode-properties-0.1.5",
+    urls = ["https://static.crates.io/crates/unicode-properties/0.1.5/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "unicode-properties-0.1",
-    srcs = [":unicode-properties-0.1.4.crate"],
+    srcs = [":unicode-properties-0.1.5.crate"],
     crate = "unicode_properties",
-    crate_root = "unicode-properties-0.1.4.crate/src/lib.rs",
+    crate_root = "unicode-properties-0.1.5.crate/src/lib.rs",
     edition = "2021",
     features = ["emoji"],
     visibility = [],
 )
 
 crate_download(
-    name = "unicode-script-0.5.8.crate",
-    sha256 = "383ad40bb927465ec0ce7720e033cb4ca06912855fc35db31b5755d0de75b1ee",
-    size_bytes = 48253,
-    strip_prefix = "unicode-script-0.5.8",
-    urls = ["https://static.crates.io/crates/unicode-script/0.5.8/download"],
+    name = "unicode-script-0.5.9.crate",
+    sha256 = "aa04c955db05429d464c74d495c1ee677e1866e783a4c3747f9c0cef7756cabf",
+    size_bytes = 48814,
+    strip_prefix = "unicode-script-0.5.9",
+    urls = ["https://static.crates.io/crates/unicode-script/0.5.9/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "unicode-script-0.5",
-    srcs = [":unicode-script-0.5.8.crate"],
+    srcs = [":unicode-script-0.5.9.crate"],
     crate = "unicode_script",
-    crate_root = "unicode-script-0.5.8.crate/src/lib.rs",
+    crate_root = "unicode-script-0.5.9.crate/src/lib.rs",
     edition = "2018",
     visibility = [],
 )
 
 crate_download(
-    name = "unicode-security-0.1.2.crate",
-    sha256 = "2e4ddba1535dd35ed8b61c52166b7155d7f4e4b8847cec6f48e71dc66d8b5e50",
-    size_bytes = 76517,
-    strip_prefix = "unicode-security-0.1.2",
-    urls = ["https://static.crates.io/crates/unicode-security/0.1.2/download"],
+    name = "unicode-security-0.1.3.crate",
+    sha256 = "4a23f3d0a5f302dbfdc8c5303c943c325e67cb478611bf1f44fb4c1520c64eb7",
+    size_bytes = 104095,
+    strip_prefix = "unicode-security-0.1.3",
+    urls = ["https://static.crates.io/crates/unicode-security/0.1.3/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "unicode-security-0.1",
-    srcs = [":unicode-security-0.1.2.crate"],
+    srcs = [":unicode-security-0.1.3.crate"],
     crate = "unicode_security",
-    crate_root = "unicode-security-0.1.2.crate/src/lib.rs",
+    crate_root = "unicode-security-0.1.3.crate/src/lib.rs",
     edition = "2018",
     features = ["default"],
     visibility = [],
@@ -16485,19 +16547,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "unicode-width-0.2.2.crate",
-    sha256 = "b4ac048d71ede7ee76d585517add45da530660ef4390e49b098733c6e897f254",
-    size_bytes = 282768,
-    strip_prefix = "unicode-width-0.2.2",
-    urls = ["https://static.crates.io/crates/unicode-width/0.2.2/download"],
+    name = "unicode-width-0.2.3.crate",
+    sha256 = "ca718471876992059f251e33aafc334346ada08042b7661dd1fe313a9bced557",
+    size_bytes = 209503,
+    strip_prefix = "unicode-width-0.2.3",
+    urls = ["https://static.crates.io/crates/unicode-width/0.2.3/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "unicode-width-0.2",
-    srcs = [":unicode-width-0.2.2.crate"],
+    srcs = [":unicode-width-0.2.3.crate"],
     crate = "unicode_width",
-    crate_root = "unicode-width-0.2.2.crate/src/lib.rs",
+    crate_root = "unicode-width-0.2.3.crate/src/lib.rs",
     edition = "2021",
     features = [
         "cjk",
@@ -16544,19 +16606,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "url-2.5.8.crate",
-    sha256 = "ff67a8a4397373c3ef660812acab3268222035010ab8680ec4215f38ba3d0eed",
-    size_bytes = 86512,
-    strip_prefix = "url-2.5.8",
-    urls = ["https://static.crates.io/crates/url/2.5.8/download"],
+    name = "url-2.5.9.crate",
+    sha256 = "f00cd2407bb42c0ef17be88d4cf020f5cceffd121665bac9b8b9493a369b3b1a",
+    size_bytes = 89968,
+    strip_prefix = "url-2.5.9",
+    urls = ["https://static.crates.io/crates/url/2.5.9/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "url-2",
-    srcs = [":url-2.5.8.crate"],
+    srcs = [":url-2.5.9.crate"],
     crate = "url",
-    crate_root = "url-2.5.8.crate/src/lib.rs",
+    crate_root = "url-2.5.9.crate/src/lib.rs",
     edition = "2018",
     features = [
         "default",
@@ -16571,21 +16633,22 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "utf8_iter-1.0.4.crate",
-    sha256 = "b6c140620e7ffbb22c2dee59cafe6084a59b5ffc27a8859a5f0d494b5d52b6be",
-    size_bytes = 10437,
-    strip_prefix = "utf8_iter-1.0.4",
-    urls = ["https://static.crates.io/crates/utf8_iter/1.0.4/download"],
+    name = "utf8_iter-1.1.0.crate",
+    sha256 = "af3bd9d3e571c26fcce9d033b87ea5ab061b8d2ffe9b7a5675d810d68f03edf0",
+    size_bytes = 14981,
+    strip_prefix = "utf8_iter-1.1.0",
+    urls = ["https://static.crates.io/crates/utf8_iter/1.1.0/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "utf8_iter-1",
-    srcs = [":utf8_iter-1.0.4.crate"],
+    srcs = [":utf8_iter-1.1.0.crate"],
     crate = "utf8_iter",
-    crate_root = "utf8_iter-1.0.4.crate/src/lib.rs",
+    crate_root = "utf8_iter-1.1.0.crate/src/lib.rs",
     edition = "2021",
     visibility = [],
+    deps = [":utf_types-1"],
 )
 
 crate_download(
@@ -16604,6 +16667,24 @@ rust_bootstrap_library(
     crate_root = "utf8parse-0.2.2.crate/src/lib.rs",
     edition = "2018",
     features = ["default"],
+    visibility = [],
+)
+
+crate_download(
+    name = "utf_types-1.0.0.crate",
+    sha256 = "3a3b425286980a367278453f3b6d28cdcb134b574e5a35824a6ff5eebad50bb6",
+    size_bytes = 19371,
+    strip_prefix = "utf_types-1.0.0",
+    urls = ["https://static.crates.io/crates/utf_types/1.0.0/download"],
+    visibility = [],
+)
+
+rust_bootstrap_library(
+    name = "utf_types-1",
+    srcs = [":utf_types-1.0.0.crate"],
+    crate = "utf_types",
+    crate_root = "utf_types-1.0.0.crate/src/lib.rs",
+    edition = "2021",
     visibility = [],
 )
 
@@ -17073,19 +17154,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "winnow-1.0.4.crate",
-    sha256 = "23b97319f7b8343df12cc98938e5c3eb436064524c8d2b4e30a1d3a36eecdf81",
-    size_bytes = 188513,
-    strip_prefix = "winnow-1.0.4",
-    urls = ["https://static.crates.io/crates/winnow/1.0.4/download"],
+    name = "winnow-1.0.5.crate",
+    sha256 = "8c3b93199df0ab874cdf0c6a94f0a0dc3423fe41f1cafb62b8bd7b1deb277aef",
+    size_bytes = 188758,
+    strip_prefix = "winnow-1.0.5",
+    urls = ["https://static.crates.io/crates/winnow/1.0.5/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "winnow-1",
-    srcs = [":winnow-1.0.4.crate"],
+    srcs = [":winnow-1.0.5.crate"],
     crate = "winnow",
-    crate_root = "winnow-1.0.4.crate/src/lib.rs",
+    crate_root = "winnow-1.0.5.crate/src/lib.rs",
     edition = "2021",
     features = [
         "alloc",
@@ -17120,19 +17201,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "yoke-0.8.3.crate",
-    sha256 = "709fe23a0424b6a435d82152b1bd3fdfb0833487d5fa90d05d42762a9891fef5",
-    size_bytes = 33132,
-    strip_prefix = "yoke-0.8.3",
-    urls = ["https://static.crates.io/crates/yoke/0.8.3/download"],
+    name = "yoke-0.8.4.crate",
+    sha256 = "417ef3fcf6c300b7dbd25c85531a746931c02ad536f3cf4786ed1e88223340b3",
+    size_bytes = 33270,
+    strip_prefix = "yoke-0.8.4",
+    urls = ["https://static.crates.io/crates/yoke/0.8.4/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "yoke-0.8",
-    srcs = [":yoke-0.8.3.crate"],
+    srcs = [":yoke-0.8.4.crate"],
     crate = "yoke",
-    crate_root = "yoke-0.8.3.crate/src/lib.rs",
+    crate_root = "yoke-0.8.4.crate/src/lib.rs",
     edition = "2021",
     features = [
         "alloc",
@@ -17173,22 +17254,22 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "zerocopy-0.8.59.crate",
-    sha256 = "6df92bf3d9227be3d53173901ddbffac2babc27ae50f397776ffd6dc33f800cb",
-    size_bytes = 287462,
-    strip_prefix = "zerocopy-0.8.59",
-    urls = ["https://static.crates.io/crates/zerocopy/0.8.59/download"],
+    name = "zerocopy-0.8.66.crate",
+    sha256 = "cba8a86aee14fc8cc6c208af60854b3d4ab7185a9a369a12c648faa2716ff42a",
+    size_bytes = 339592,
+    strip_prefix = "zerocopy-0.8.66",
+    urls = ["https://static.crates.io/crates/zerocopy/0.8.66/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "zerocopy-0.8",
-    srcs = [":zerocopy-0.8.59.crate"],
+    srcs = [":zerocopy-0.8.66.crate"],
     crate = "zerocopy",
-    crate_root = "zerocopy-0.8.59.crate/src/lib.rs",
+    crate_root = "zerocopy-0.8.66.crate/src/lib.rs",
     edition = "2021",
     env = {
-        "CARGO_PKG_VERSION": "0.8.59",
+        "CARGO_PKG_VERSION": "0.8.66",
     },
     features = ["simd"],
     visibility = [],
@@ -17271,19 +17352,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "zerovec-0.11.8.crate",
-    sha256 = "bb0464e17806c1d976d5cba29399c7f08e516e279e2ba493f63123b5fca67dd8",
-    size_bytes = 130820,
-    strip_prefix = "zerovec-0.11.8",
-    urls = ["https://static.crates.io/crates/zerovec/0.11.8/download"],
+    name = "zerovec-0.11.9.crate",
+    sha256 = "f58a2799cfe9a1670c7ea8edbd52ef8edb93cb37a7f83bf31ba9e35d9dae6a40",
+    size_bytes = 132005,
+    strip_prefix = "zerovec-0.11.9",
+    urls = ["https://static.crates.io/crates/zerovec/0.11.9/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "zerovec-0.11",
-    srcs = [":zerovec-0.11.8.crate"],
+    srcs = [":zerovec-0.11.9.crate"],
     crate = "zerovec",
-    crate_root = "zerovec-0.11.8.crate/src/lib.rs",
+    crate_root = "zerovec-0.11.9.crate/src/lib.rs",
     edition = "2021",
     features = [
         "alloc",
@@ -17299,19 +17380,19 @@ rust_bootstrap_library(
 )
 
 crate_download(
-    name = "zerovec-derive-0.11.6.crate",
-    sha256 = "34df6fc39dbd26ddc9c10e6a2984476e13acce22e64e4487636ef494369225da",
-    size_bytes = 23102,
-    strip_prefix = "zerovec-derive-0.11.6",
-    urls = ["https://static.crates.io/crates/zerovec-derive/0.11.6/download"],
+    name = "zerovec-derive-0.11.7.crate",
+    sha256 = "c3743ddbf47738d929cd1ae2e199d40d0162979dfe31aef8ae646d2bf00bf97a",
+    size_bytes = 23232,
+    strip_prefix = "zerovec-derive-0.11.7",
+    urls = ["https://static.crates.io/crates/zerovec-derive/0.11.7/download"],
     visibility = [],
 )
 
 rust_bootstrap_library(
     name = "zerovec-derive-0.11",
-    srcs = [":zerovec-derive-0.11.6.crate"],
+    srcs = [":zerovec-derive-0.11.7.crate"],
     crate = "zerovec_derive",
-    crate_root = "zerovec-derive-0.11.6.crate/src/lib.rs",
+    crate_root = "zerovec-derive-0.11.7.crate/src/lib.rs",
     edition = "2021",
     proc_macro = True,
     visibility = [],
