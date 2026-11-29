@@ -89,12 +89,10 @@ def _sysroot_impl(ctx: AnalysisContext) -> list[Provider]:
     rustc_target_triple = ctx.attrs.rust_toolchain[RustToolchainInfo].rustc_target_triple
 
     sysroot_content = {}
-    for dep in deps.traverse():
-        path = "lib/rustlib/{}/lib/{}".format(
-            rustc_target_triple,
-            dep.crate.outputs[LinkStrategy("static_pic")][MetadataKind("link")].basename,
-        )
-        sysroot_content[path] = dep.artifact
+    for dep in deps.graph.traverse():
+        artifact = dep.crate.outputs[LinkStrategy("static_pic")][MetadataKind("link")]
+        path = "lib/rustlib/{}/lib/{}".format(rustc_target_triple, artifact.basename)
+        sysroot_content[path] = artifact
 
     sysroot = ctx.actions.copied_dir("sysroot", sysroot_content)
     return [
