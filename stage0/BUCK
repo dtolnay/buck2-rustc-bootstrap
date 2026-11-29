@@ -69,18 +69,18 @@ stage0_sysroot(
 
 ci_artifact(
     name = "rust_dev",
-    commit = "fba1b05a7bd8bdc73080edd02f672cef44648267",
-    component = "rust-dev-beta",
+    commit = "20ddd01716a87c0fcf06ae4752d85a4abc15bcdf",
+    component = "rust-dev-1.100.1",
     incoming_transition = ":stage0_configuration",
     manifest = "//:stage0_manifest",
     sha256 = {
-        "aarch64-apple-darwin": "1360840d833388bcf5f3c8da2fa3475fb39c380203785082a5e3083a8bd7e3e7",
-        "aarch64-pc-windows-msvc": "8454816cedf8a6ef8c3e36085c1fec374141a871260e1bfe7ddc65abcb1ea2a1",
-        "aarch64-unknown-linux-gnu": "2a9eb733c631b867be004e5309fcb42e68d47fe9c7a24dc0e556216009cd457f",
-        "riscv64gc-unknown-linux-gnu": "7f2ddccc19e040e6228f09bb07c21860700b1faa67b7e4b514dd39cbbb3f49bb",
-        "x86_64-apple-darwin": "84b110c48fb32c2a388b35114203b7d450bdfa154bec938c0da33b6ae1a9ea54",
-        "x86_64-pc-windows-msvc": "d69a46f3068f1976a85b9d7cda6f2ab7030b2bf350d18fc754c8d0b2dc6cabe5",
-        "x86_64-unknown-linux-gnu": "5101e197006f166da80747b6cbb5bc05f40fdf9ac8226dd90ce8797173bbea1f",
+        "aarch64-apple-darwin": "9301696f763cdaad0c6ab44a866aab8f50c103da5d09f1c16a6d915d62d3aae5",
+        "aarch64-pc-windows-msvc": "f28620a03ecb93c535100e16add718a2ef6e04f005267598e092cab6ba9af8f3",
+        "aarch64-unknown-linux-gnu": "34d9e9cee3b2836afa485a7598256b2976aa6c281e584a803691cec38bc5b47c",
+        "riscv64gc-unknown-linux-gnu": "4eaefb1ba76bbb51bb94a7eea727a3d6802633bfa72f4af2a667d27be0fbcf69",
+        "x86_64-apple-darwin": "cf4a835b3c5844d8c9ba667bcb172ca66a151fac0c7f1b5d90ba602f8fa6948a",
+        "x86_64-pc-windows-msvc": "c772e436fc254e906ce2febb4e7955ec2dbc7731469d130244e746896b7fa8bf",
+        "x86_64-unknown-linux-gnu": "46e07882033dff2bc8fe987443c83f05997c2bfc403a0a380be647ee7257d353",
     },
 )
 

@@ -1,0 +1,4 @@
+extra_srcs = [
+    "../../tests/ui/attributes/doc_examples/*.rs",
+    "../../tests/ui/attributes/doc_examples/*.stderr",
+]
