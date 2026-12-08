@@ -6,15 +6,14 @@ load(
     "CxxInternalTools",
     "CxxPlatformInfo",
     "CxxToolchainInfo",
+    "HeaderMode",
     "LinkerInfo",
     "LinkerType",
     "PicBehavior",
     "RuntimeDependencyHandling",
     "ShlibInterfacesMode",
 )
-load("@prelude//cxx:headers.bzl", "HeaderMode")
-load("@prelude//linking:link_info.bzl", "LinkStyle")
-load("@prelude//linking:lto.bzl", "LtoMode")
+load("@prelude//linking:types.bzl", "LinkStyle", "LtoMode")
 load("@prelude//os_lookup:defs.bzl", "Os", "OsLookup")
 load("@prelude//toolchains:cxx.bzl", "CxxToolsInfo")
 load("//target:target_triple.bzl", "TargetTriple")
